@@ -1,0 +1,2 @@
+# linker
+Simple linker script!
